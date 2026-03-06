@@ -1,0 +1,240 @@
+*{
+    margin: 0;padding: 0;box-sizing: border-box; font-family: arial;
+}
+.nav-bar{
+    height: 90px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    gap: 300px;
+    /* border: 1px solid rgba(128, 128, 128, 0.245); */
+    
+}
+.nav1{
+    width: 20%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.nav1 h2{
+    font-size: 40px;
+    color: black;
+}
+.nav1 img{
+    height: 100px;
+    width: 100px;
+}
+.nav2{
+    height: auto;
+    width: 70%;
+    display: flex;
+    justify-content:center ;
+    align-items:center;
+    /* border: 2px solid red; */
+  
+}
+.nav2 ul{
+    width: 100%;
+    display: flex;
+    justify-content:start;
+    list-style:none;
+    gap: 40px;
+    padding: 10px 20px;
+    gap: 30px;
+  
+}
+.nav2 ul li a{
+    text-decoration: none;
+    color:black;
+    font-size: 20px;
+}
+.nav2 button{
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: blueviolet;
+    color: black;
+    font-size: 15px;
+    font-weight: 600;    
+}
+.main{
+    display:flex ;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    width: 97%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") no-repeat center center/cover;
+    background-position:top;
+
+    height: 70vh;
+    padding: 40px;
+    position:relative;
+    color:white;   
+    display:flex;
+    border-radius:30px;
+}
+.container::before{
+    content: '';
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.305);
+    border-radius:30px;
+
+}
+
+.top-section {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    z-index: 15;
+  
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.city-info h1 {
+    font-size: 70px;
+    margin: 0;
+    z-index: 15;  
+}
+
+.update {
+    margin-top: 10px;
+    opacity: 0.8;
+
+
+}
+
+.search-box {
+    margin-top: 20px;
+}
+
+.search-box input {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    width: 200px;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin-left: 5px;
+    
+}
+
+.weather-card {
+    background: linear-gradient(135deg, #6a5acd, #483d8b);
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    width: 250px;
+    z-index: 1111;
+    
+}
+
+.weather-card h2 {
+    font-size: 60px;
+    margin: 10px 0;
+}
+
+.details {
+    margin-top: 30px;
+    background: rgba(160, 155, 155, 0.578);
+    padding: 20px;
+    border-radius: 20px;
+    width: 350px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.detail-box {
+    text-align: center;
+}
+.detail-box p, h3{
+    font-size: 20px;
+}
+
+
+/* Forecast Section */
+
+.forecast-section {
+    margin-top: 10px;
+    /* background-color:; */
+}
+
+.forecast-header {
+    display: flex;
+    gap: 30px;
+    font-size: 22px;
+    margin-bottom: 20px;
+ 
+}
+
+.forecast-header h2 {
+    cursor: pointer;
+    opacity: 0.5;
+    margin-left: 40px;
+}
+
+.forecast-header .active {
+    opacity: 1;
+    border-bottom: 3px solid #6a5acd;
+    padding-bottom: 5px;
+}
+
+.forecast-container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    overflow-x: auto;
+ 
+}
+
+.forecast-card {
+    background: #f2f2f2;
+    color: #333;
+    padding: 25px;
+    border-radius: 25px;
+    min-width: 250px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.64);
+    box-shadow: inset;
+}
+
+.forecast-card img {
+    width: 80px;
+}
+
+.forecast-card h3 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.small-info {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.login{
+    width: 100%;
+    border: 2px solid red;
+}
